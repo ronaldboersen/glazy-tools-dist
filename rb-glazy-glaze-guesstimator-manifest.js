@@ -1,1 +1,1 @@
-window.RB_GLAZY_GLAZE_GUESSTIMATOR_MANIFEST={"version":"0.1.52","script":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-glaze-guesstimator-v0.1.52.js","style":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-glaze-guesstimator-v0.1.52.css"};
+window.RB_GLAZY_GLAZE_GUESSTIMATOR_MANIFEST={"version":"0.1.53","script":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-glaze-guesstimator-v0.1.53.js","style":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-glaze-guesstimator-v0.1.53.css"};
