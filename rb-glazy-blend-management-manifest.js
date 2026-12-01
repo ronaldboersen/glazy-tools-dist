@@ -1,1 +1,1 @@
-window.RB_GLAZY_BLEND_MANAGEMENT_MANIFEST={"version":"1.0.26","script":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-blend-management-v1.0.26.js","style":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-blend-management-v1.0.26.css"};
+window.RB_GLAZY_BLEND_MANAGEMENT_MANIFEST={"version":"1.0.27","script":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-blend-management-v1.0.27.js","style":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-blend-management-v1.0.27.css"};
