@@ -1,1 +1,1 @@
-window.RB_GLAZY_PHOTO_IMPORT_MANIFEST={"version":"0.2.7","script":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-photo-import-v0.2.7.js","style":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-photo-import-v0.2.7.css"};
+window.RB_GLAZY_PHOTO_IMPORT_MANIFEST={"version":"0.2.8","script":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-photo-import-v0.2.8.js","style":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-photo-import-v0.2.8.css"};
