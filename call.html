@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Call</title>
+<!--
+  Opens the phone app for the number after the # in the address: call.html#0211234567
+  Ronald's iPhone widget "Pottery classes" links here, because a widget may only open https:// addresses, not tel:.
+  The page holds no names or numbers. What follows the # stays in the browser and is never sent to a server.
+-->
+<style>
+  body { font: 17px/1.5 system-ui, sans-serif; margin: 0; min-height: 100vh; display: grid; place-items: center; background: #fff; color: #666; }
+  a { display: block; padding: 16px 32px; border-radius: 8px; background: #4f4f4f; color: #fff; font-size: 20px; text-decoration: none; }
+  @media (prefers-color-scheme: dark) { body { background: #0a0a0a; color: #a1a1a1; } }
+</style>
+</head>
+<body>
+<main></main>
+<script>
+  // Digits only, with an optional + in front: nothing else from the address reaches the page or the phone app.
+  function show(dial) {
+    var main = document.querySelector('main'), number = (location.hash.match(/^#(\+?\d{7,15})$/) || [])[1];
+    main.textContent = number ? '' : 'No phone number to call.';
+    if (!number) return;
+    var link = document.createElement('a');
+    link.href = 'tel:' + number;
+    link.textContent = 'Call ' + number;
+    main.append(link);
+    if (dial) location.href = link.href; // the iPhone asks before it calls; the button is there if it was cancelled
+  }
+  show(false);
+  addEventListener('load', function () { setTimeout(show, 50, true); }); // the page is finished before the phone app opens
+  addEventListener('hashchange', function () { show(true); });
+</script>
+</body>
+</html>
