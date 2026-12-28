@@ -1,1 +1,1 @@
-window.RB_GLAZY_MIX_CHECKLIST_MANIFEST={"version":"1.1.20","script":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-mix-checklist-v1.1.20.js","style":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-mix-checklist-v1.1.20.css"};
+window.RB_GLAZY_MIX_CHECKLIST_MANIFEST={"version":"1.1.21","script":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-mix-checklist-v1.1.21.js","style":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-mix-checklist-v1.1.21.css"};
