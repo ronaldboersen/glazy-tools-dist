@@ -1,1 +1,1 @@
-window.RB_GLAZY_COLOUR_BLEND_MANIFEST={"version":"1.3.2","script":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-colour-blend-v1.3.2.js","style":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-colour-blend-v1.3.2.css"};
+window.RB_GLAZY_COLOUR_BLEND_MANIFEST={"version":"1.3.3","script":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-colour-blend-v1.3.3.js","style":"https://ronaldboersen.github.io/glazy-tools-dist/rb-glazy-colour-blend-v1.3.3.css"};
